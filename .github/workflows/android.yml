@@ -25,7 +25,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q "KA-Browser-NEW.zip" -d source
+          unzip -q "KA-Browser-Android-Project(1).zip" -d source
       - name: Fix SslError import
         run: |
           sed -i 's/import android\.webkit\.SslError;/import android.net.http.SslError;/' source/KA-Browser/app/src/main/java/com/ka/browser/MainActivity.java
